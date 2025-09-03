@@ -14,8 +14,8 @@ Il flusso di lavoro è semplice: le attività si spostano da sinistra a destra p
 ### Esempio di Kanban Fisico
 Immagina una lavagna con post-it che si spostano da una colonna all'altra, rappresentando visivamente il flusso di lavoro, proprio come nel metodo Kanban originale.
 
-### Pipeline Predefinite in ZenHub
-ZenHub organizza il lavoro in **colonne** per seguire il flusso del progetto:
+### Pipeline Predefinite
+flusso del progetto:
 
 1. **New Issues**: La "posta in arrivo" delle issue appena create. Vanno analizzate e smistate rapidamente.
 2. **Icebox**: Un archivio per le attività a lungo termine. Le attività che non devono essere dimenticate, ma nemmeno visualizzate ogni giorno.
