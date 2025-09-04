@@ -163,3 +163,111 @@ La **velocity** è la capacità del team, misurata in story points completati pe
 
 ### Conclusioni
 Questi strumenti (Kanban board, User Stories, Story Points, Sprint Planning) sono essenziali per la gestione agile dei progetti, aiutando il team a rimanere organizzato, efficiente e focalizzato sugli obiettivi di business.
+
+
+# Scrum Process Guide
+
+## Quando e Dove si Tiene il Daily Stand-Up
+Il **daily stand-up** deve avvenire ogni giorno alla stessa ora e nello stesso luogo, in modo che tutti sappiano dove e quando partecipare. Il meeting deve essere sempre tempestivo e prevedibile.
+
+### Cos'è il Daily Stand-Up?
+Il **daily stand-up** è un incontro breve in cui ogni membro del team risponde a tre domande fondamentali:
+1. **Cosa ho fatto ieri?**
+2. **Cosa farò oggi?**
+3. **Ci sono impedimenti o blocchi?**
+
+Il meeting dura 15 minuti e ogni membro deve essere preparato a rispondere a queste domande. I partecipanti devono stare in piedi per mantenere l'incontro conciso e mirato.
+
+### Ruolo del Scrum Master
+Il **Scrum Master** deve essere sempre presente al meeting per facilitare la rimozione di eventuali blocchi. Se qualcuno del team è bloccato, il Scrum Master è lì per aiutare a risolvere il problema e permettere al team di andare avanti.
+
+### Ruolo del Product Owner
+Il **Product Owner** può partecipare, ma non dovrebbe mai parlare a meno che non venga interpellato. Il daily stand-up non è un meeting di aggiornamento sullo stato del progetto per il Product Owner, ma piuttosto un incontro per il team di sviluppo. Il Product Owner è quindi opzionale e non deve "drillare" il team con domande o approfondimenti.
+
+### Domande Fondamentali da Rispondere
+Ogni membro del team deve rispondere alle seguenti tre domande:
+1. **Cosa ho fatto ieri?**
+2. **Cosa farò oggi?**
+3. **Ci sono impedimenti o blocchi?**
+
+Queste risposte permettono al team di allinearsi e comprendere chi sta lavorando su cosa. Se qualcuno è bloccato, il Scrum Master interviene per rimuovere gli ostacoli e far proseguire il lavoro.
+
+### Gestione degli Argomenti Non Rilevanti
+Se durante il meeting emergono argomenti non direttamente legati alle tre domande, questi devono essere "messi da parte" o "messi nel parcheggio" (tabled). Il Scrum Master deve annotare questi argomenti per non dimenticarli, ma non devono interferire con la durata del meeting. Dopo il meeting, chi è interessato può rimanere per discutere ulteriormente.
+
+---
+
+## La Sprint Review in Scrum
+
+### Cos'è una Sprint Review?
+La **Sprint Review** è il momento in cui il team di sviluppo presenta il lavoro completato durante lo sprint. È il momento per dimostrare le funzionalità implementate, con una demo dal vivo di ciò che è stato sviluppato. Ogni funzionalità viene mostrata al **Product Owner** e agli **stakeholder**, che valutano se soddisfa i criteri di accettazione. Se una funzionalità è approvata, la relativa storia viene spostata dalla colonna **Done** alla colonna **Closed**.
+
+### Chi Dovrebbe Partecipare alla Sprint Review?
+La Sprint Review dovrebbe coinvolgere tutti i membri del team Scrum:
+- **Product Owner**
+- **Scrum Master**
+- **Sviluppatori**
+- **Stakeholder**
+- **Clienti**
+
+Chiunque sia interessato a vedere la demo può partecipare a questa riunione, che è il momento in cui gli sviluppatori "brillano" mostrando il loro lavoro.
+
+### Come Gestire il Feedback Durante la Sprint Review
+Durante la Sprint Review, i feedback degli stakeholder e del Product Owner sono fondamentali. Le osservazioni emerse durante la demo possono portare alla creazione di nuove storie nel backlog, che potrebbero aggiungere funzionalità o modificare l'orientamento del prodotto. Questo approccio iterativo consente di sviluppare funzionalità che non sarebbero state pensate in fase di pianificazione iniziale.
+
+### Cosa Fare con le Storie Rifiutate
+Se una storia viene rifiutata dal Product Owner, non va semplicemente spostata al prossimo sprint. È importante trattarla con attenzione. Una pratica comune è:
+1. **Chiudere la storia** per non influire sulla velocità (velocity) del team.
+2. **Aggiungere un'etichetta** per segnare che la storia è incompleta o errata.
+3. **Creare una nuova storia** con i criteri di accettazione corretti per il prossimo sprint.
+
+Questo approccio permette di mantenere la velocità accurata, evitando di falsare i dati di sprint successivi.
+
+---
+
+## La Sprint Retrospective in Scrum
+
+### Cos'è una Sprint Retrospective?
+La **Sprint Retrospective** è un incontro in cui il team riflette su come è andato lo sprint. È un'occasione per analizzare la salute del processo e del team, per identificare cosa è andato bene e cosa potrebbe essere migliorato. Questa riunione è cruciale per il miglioramento continuo.
+
+### Chi Dovrebbe Partecipare alla Sprint Retrospective?
+Solo il **team di sviluppo** e il **Scrum Master** devono partecipare alla Sprint Retrospective. Il **Product Owner** non viene invitato in modo che i membri del team possano parlare liberamente, senza sentirsi intimiditi o preoccupati di non dire qualcosa che potrebbe risultare negativo per il Product Owner.
+
+### Le Tre Domande Fondamentali
+Durante la Sprint Retrospective, vengono fatte tre domande chiave per riflettere sullo sprint:
+1. **Cosa abbiamo fatto bene?**
+   Cosa è andato bene durante lo sprint e che dovremmo continuare a fare in futuro?
+2. **Cosa non è andato bene?**
+   Cosa non ha funzionato e che dovremmo smettere di fare?
+3. **Cosa dobbiamo cambiare?**
+   Quali cambiamenti possiamo introdurre nel prossimo sprint per migliorare?
+
+Il ruolo del **Scrum Master** è quello di documentare i cambiamenti suggeriti e garantire che vengano messi in pratica nel prossimo sprint. Non è necessario implementare tutti i cambiamenti proposti, ma è importante che qualcosa venga effettivamente modificato per dimostrare che il feedback è stato preso seriamente.
+
+### L'Obiettivo della Sprint Retrospective
+Il goal della Sprint Retrospective è il miglioramento continuo. La squadra deve sentirsi motivata e ascoltata, con la consapevolezza che i cambiamenti suggeriti porteranno a un miglioramento concreto nel prossimo sprint. Se non ci sono cambiamenti tangibili, il valore della riunione potrebbe essere messo in discussione.
+
+---
+
+## Gestire il Lavoro Non Completato
+
+### Storie Non Iniziate
+Le storie **non toccate** durante lo sprint vanno spostate in cima al **product backlog**. Evita di spostarle direttamente nel prossimo sprint, perché potrebbero non essere più una priorità. Se una nuova funzionalità è emersa durante lo sprint, potrebbe essere necessario darle la priorità rispetto a quelle non completate.
+
+### Storie Non Completate
+Se una storia è stata **parzialmente completata**, non spostarla nel prossimo sprint. Questo potrebbe alterare la velocità del team. Ecco cosa fare:
+- **Ridurre il punteggio della storia**: Se il lavoro su una storia era stato stimato per 8 punti, ma è stato completato solo per 4, riduci il punteggio a 4.
+- **Creare una Nuova Storia**: Scrivi una nuova storia per il lavoro restante, assegnandole i punti che erano rimasti da completare.
+
+In questo modo, il team riceve il credito per i punti completati, e la velocità sarà correttamente riflessa.
+
+---
+
+## Prepararsi per il Prossimo Sprint
+Ecco come prepararti al meglio per il prossimo sprint:
+1. **Chiudere tutte le Storie dello Sprint Attuale**: Assicurati che tutte le storie del sprint in corso siano chiuse.
+2. **Gestire le Storie Non Completate**: Tutte le storie non completate devono essere gestite correttamente:
+   - Se sono completamente non iniziate, spostale nel backlog.
+   - Se sono parzialmente completate, assegnale i punti giusti e crea una nuova storia per il lavoro rimanente.
+3. **Chiudere il Milestone dello Sprint**: Se hai utilizzato un milestone, rimuovi le storie da esso e spostale nel backlog. Creerai un nuovo milestone per il prossimo sprint.
+
